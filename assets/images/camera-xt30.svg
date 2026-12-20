@@ -70,7 +70,7 @@
   <ellipse cx="146" cy="119" rx="11" ry="6" fill="#fff" opacity="0.22" transform="rotate(-30 146 119)"/>
   <circle cx="176" cy="148" r="3" fill="#fff" opacity="0.12"/>
   <path id="lensText" d="M111.5 134 A48.5 48.5 0 0 1 208.5 134" fill="none"/>
-  <text fill="#9ea39c" font-family="Helvetica Neue, Arial, sans-serif" font-size="6.5" font-weight="700" letter-spacing="1.4">
-    <textPath href="#lensText" startOffset="50%" text-anchor="middle">SIGMA 18-50mm F2.8</textPath>
+  <text fill="#9ea39c" font-family="Helvetica Neue, Arial, sans-serif" font-size="6.5" font-weight="700" letter-spacing="1.1">
+    <textPath href="#lensText" startOffset="50%" text-anchor="middle">FUJIFILM XF16-50mm F2.8-4.8</textPath>
   </text>
 </svg>
